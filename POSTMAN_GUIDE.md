@@ -111,5 +111,4 @@ This collection demonstrates:
 * Using environment variables
 * Writing basic test scripts
 * Organizing and documenting APIs professionally
-
----
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
